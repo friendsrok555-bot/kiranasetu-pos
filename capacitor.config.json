@@ -1,0 +1,23 @@
+{
+  "appId": "com.kiranasetu.pos",
+  "appName": "KiranaSetu POS",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#0B2545",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0B2545",
+      "showSpinner": false
+    }
+  }
+}
